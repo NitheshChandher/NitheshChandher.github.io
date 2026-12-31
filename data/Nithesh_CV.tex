@@ -1,0 +1,235 @@
+%-------------------------------------------------------------------------------
+% CV of Nithesh Chandher Karthikeyan
+% Layout: classic single-column resume (in the style of "Jake's Resume", MIT).
+% Compile with pdfLaTeX (Overleaf default).
+%-------------------------------------------------------------------------------
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\me}{\textbf{N.~C.~Karthikeyan}}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Nithesh Chandher Karthikeyan} \\ \vspace{2pt}
+  \small \faMapMarker*\ Norrköping, Sweden $|$ \href{tel:+46769071454}{\faPhone\ +46 769071454} $|$
+  \href{mailto:nithesh.chandher1997@gmail.com}{\faEnvelope\ nithesh.chandher1997@gmail.com} $|$
+  \href{https://nitheshchandher.github.io}{\faGlobe\ nitheshchandher.github.io} \\
+  \href{https://www.linkedin.com/in/nitheshchandher}{\faLinkedin\ linkedin.com/in/nitheshchandher} $|$
+  \href{https://github.com/NitheshChandher}{\faGithub\ github.com/NitheshChandher} $|$
+  \href{https://scholar.google.com/citations?user=gXYH39oAAAAJ}{\faGraduationCap\ Google Scholar}
+\end{center}
+
+%----------SUMMARY----------
+\section{Summary}
+\small{
+Final-year PhD candidate in Generative AI at Linköping University (WASP), specialising in
+\textbf{diffusion models}, \textbf{representation learning} and \textbf{synthetic data generation} for computer vision.
+Prior experience as a Research Engineer building cloud ML infrastructure and supporting international
+benchmarks (VOT 2022, GENEA 2022). Seeking \textbf{Research Scientist}, \textbf{Applied Scientist / ML Engineer} and
+\textbf{postdoctoral} roles from late 2027; based in Sweden and open to relocation.
+}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Linköping University}{Norrköping, Sweden}
+    {Ph.D., Visualization (Machine Learning)}{Jan 2023 -- Expected 2027}
+    \resumeItemListStart
+      \resumeItem{Thesis focus: Generative AI for synthetic imaging. Division of Media and Information Technology.}
+      \resumeItem{Advisors: Prof.~Gabriel Eilertsen and Prof.~Jonas Unger. Funded by the Wallenberg AI, Autonomous Systems and Software Program (WASP).}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Uppsala University}{Uppsala, Sweden}
+    {M.Sc., Computer Science}{Sep 2019 -- Jul 2021}
+    \resumeItemListStart
+      \resumeItem{Thesis: \textit{Analysis of Visual Political Communication on YouTube} (UU-InfoLab, advisor Prof.~Matteo Magnani).}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Vellore Institute of Technology (VIT)}{Vellore, India}
+    {B.Tech., Computer Science and Engineering; CGPA 8.19/10}{2015 -- 2019}
+\resumeSubHeadingListEnd
+
+%----------EXPERIENCE----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Doctoral Student -- Generative AI}{Jan 2023 -- Present}
+    {Linköping University \& WASP}{Norrköping, Sweden}
+    \resumeItemListStart
+      \resumeItem{Develop \textbf{representation-conditioned latent diffusion models} that steer image generation with learned visual representations.}
+      \resumeItem{Led a systematic comparison of image representation encoders (self-supervised, vision-language, supervised) as conditioning signals; published in JVCIR with open-source code.}
+      \resumeItem{Use guided diffusion to generate \textbf{synthetic training data} for downstream computer vision models (CVPR 2026 Workshop).}
+      \resumeItem{Lecturer on sequence modelling in the Deep Learning course; organiser of the Visual Computing Lab reading group.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Research Engineer}{Jul 2021 -- Dec 2022}
+    {WASP Research Arena Media and Language (WARA ML), Umeå University}{Umeå, Sweden}
+    \resumeItemListStart
+      \resumeItem{Designed, implemented and maintained the WARA ML machine learning platform on OpenStack cloud infrastructure.}
+      \resumeItem{Supported benchmarking for the VOT 2022 visual object tracking challenge (evaluation and leaderboard) and the GENEA 2022 gesture generation challenge.}
+      \resumeItem{Provisioned datasets and coordinated platform requirements with academic and industry partners, including annotation support for an Ericsson SLAM dataset.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Research Intern \& M.Sc.\ Thesis Student}{Sep 2020 -- Jul 2021}
+    {Uppsala University Information Laboratory (UU-InfoLab)}{Uppsala, Sweden}
+    \resumeItemListStart
+      \resumeItem{Built transfer-learning image classifiers and OCR / vision-API pipelines to analyse visual political communication in YouTube videos; established a benchmark against state-of-the-art models.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Machine Learning Intern}{Oct 2020 -- Dec 2020}
+    {Screel Labs}{}
+    \resumeItemListStart
+      \resumeItem{Built an image-segmentation and handwriting-recognition pipeline (Google Vision API) to digitise handwritten medical records.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Graduate Teaching Assistant}{Sep 2020 -- Mar 2021}
+    {Uppsala University -- Data Mining I (1DL360)}{Uppsala, Sweden}
+    \resumeItemListStart
+      \resumeItem{Supervised student projects on data preprocessing, classification, clustering and association rule mining.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Student Intern}{Jun 2018 -- Jul 2018}
+    {Hewlett Packard Enterprise}{Chennai, India}
+    \resumeItemListStart
+      \resumeItem{Android application development.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------PUBLICATIONS----------
+\section{Publications}
+\begin{enumerate}[leftmargin=0.3in, label={[\arabic*]}, itemsep=1pt]
+  \small
+  \item \me, J.~Unger, G.~Eilertsen.
+        \href{https://doi.org/10.1016/j.jvcir.2026.104950}{\textit{Evaluating representation conditioned diffusion models: A comparative study of image-based representation encoders}}.
+        Journal of Visual Communication and Image Representation (JVCIR), 2026.
+  \item \me, J.~Unger, G.~Eilertsen.
+        \href{https://arxiv.org/abs/2605.27495}{\textit{Representation-Conditioned Diffusion Models for Guided Training Data Generation}}.
+        3rd Synthetic Data for Computer Vision Workshop, CVPR 2026.
+  \item \me, J.~Unger, G.~Eilertsen.
+        \href{https://arxiv.org/abs/2605.27343}{\textit{Towards Controllable Image Generation through Representation Conditioning}}.
+        Swedish Symposium on Image Analysis and Deep Learning (SSBA/SSDL), 2025.
+  \item \me.
+        \href{https://uu.diva-portal.org/smash/record.jsf?pid=diva2\%3A1574931}{\textit{Analysis of Visual Political Communication on YouTube}}.
+        M.Sc.\ Thesis, Uppsala University, 2021.
+  \item A.~C.~Turgut, \ldots, \me, \ldots, V.~Vipra (11 authors).
+        \href{https://github.com/EricssonResearch/damp}{\textit{Decentralized Air Quality Monitoring and Prediction (DAMP) using Federated Learning}}.
+        Product Report, Ericsson Research, 2020.
+  \item \me*, A.~Ananthasamy*, Y.~B.~Sundaresan.
+        \href{https://www.ijrte.org/wp-content/uploads/papers/v8i2S4/B10030782S419.pdf}{\textit{Intelligent Framework for Public Transport Bus Services System}}.
+        International Journal of Recent Technology and Engineering (IJRTE), 2019.
+\end{enumerate}
+\vspace{-4pt}
+{\footnotesize * equal contribution. Under review: one submission to WACV 2027 and one co-authored submission to ACCV 2026.}
+
+%----------SKILLS----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Generative AI \& Vision}{: Diffusion Models, Representation Learning, Synthetic Data Generation, Computer Vision, GANs, Deep Learning, Model Evaluation \& Benchmarking} \\
+    \textbf{LLMs \& Agents}{: Large Language Models, Fine-Tuning, Retrieval-Augmented Generation (RAG), Prompt Engineering, AI Agents} \\
+    \textbf{Programming}{: Python, C/C++, SQL} \\
+    \textbf{Frameworks \& Tools}{: PyTorch, Hugging Face, TensorFlow/Keras, NumPy, Pandas, scikit-learn, OpenCV, Databricks} \\
+    \textbf{Infrastructure}{: GPU training, Docker, OpenStack cloud} \\
+    \textbf{Languages}{: English (professional), Tamil (native), Swedish (elementary)}
+  }}
+\end{itemize}
+
+%----------CERTIFICATIONS----------
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=-2pt]
+  \small
+  \item \textbf{Academy Accreditation -- Generative AI Fundamentals}, Databricks \hfill Dec 2026
+  \item \textbf{AI for All: From Basics to GenAI Practice}, NVIDIA \hfill Dec 2026
+  \item \textbf{AI Agents Fundamentals}, Hugging Face \hfill Dec 2026
+  \item \textbf{Career Essentials in Generative AI}, Microsoft \& LinkedIn \hfill Dec 2026
+  \item \textbf{Build Better Generative Adversarial Networks (GANs)}, DeepLearning.AI \hfill Feb 2023
+  \item \textbf{Introduction to Data Science Specialization}, IBM / Coursera \hfill Aug 2020
+\end{itemize}
+
+%----------TALKS & TEACHING----------
+\section{Talks \& Teaching}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=-2pt]
+  \small
+  \item \textbf{60\% PhD Seminar}: \href{https://youtu.be/OPYVR-TRxn8}{Representation Conditioned Diffusion Models for Controllable Image Generation} \hfill Sep 2026
+  \item \textbf{Research Presentation}: \href{https://youtu.be/D_G_ODieLYU}{Representation Conditioned Diffusion Models} \hfill Nov 2025
+  \item \textbf{Lectures}: Sequence Modelling, Deep Learning course, Linköping University
+        \href{https://youtu.be/InhOs35vocA}{[2024]} \href{https://youtu.be/AR5tsRM7Ov4}{[2025]} \hfill 2024, 2025
+  \item \textbf{Posters}: WASP Winter Conference 2026, SSBA/SSDL 2025, WASP Academia--Industry Days 2024, MIT 2023
+\end{itemize}
+
+%----------SERVICE----------
+\section{Leadership \& Service}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=-2pt]
+  \small
+  \item \textbf{Co-Organizer}, WASP PhD Study Trip to Vietnam \hfill 2026
+  \item \textbf{Organizer}, Visual Computing Lab (VCL) Reading Group, Linköping University \hfill 2026
+  \item \textbf{Deputy PhD Representative}, Media and Information Technology, Linköping University \hfill 2024 -- 2025
+  \item \textbf{Co-Organizer}, WASP Summer School \hfill 2022, 2023
+  \item \textbf{Research \& industry visits} (WASP): Google DeepMind, Stanford, Harvard, MIT, Politecnico di Milano, VinUniversity
+\end{itemize}
+
+\end{document}

@@ -1,278 +1,505 @@
-
 <!doctype html>
-<html lang="en-us">
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W1QPLQGQSQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-W1QPLQGQSQ');
+  </script>
 
-  <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W1QPLQGQSQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-W1QPLQGQSQ');
-</script>
-
-  <link href="http://gmpg.org/xfn/11" rel="profile">
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nithesh Chandher Karthikeyan · PhD in Generative AI &amp; Computer Vision</title>
   <meta name="author" content="Nithesh Chandher Karthikeyan">
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
-  <meta http-equiv='cache-control' content='no-cache'>
-  <meta http-equiv='expires' content='0'>
-  <meta http-equiv='pragma' content='no-cache'>
-  <title>
-      About &middot; Nithesh Chandher Karthikeyan
-  </title>
+  <meta name="description" content="Nithesh Chandher Karthikeyan, final-year PhD student at Linköping University (WASP) researching diffusion models, representation learning and synthetic data. Open to Research Scientist and ML Engineer roles from late 2027.">
+  <meta name="keywords" content="Nithesh Chandher Karthikeyan, diffusion models, generative AI, computer vision, representation learning, synthetic data, machine learning, PhD, Linköping University, WASP, research scientist, ML engineer">
+  <link rel="canonical" href="https://nitheshchandher.github.io/">
 
-  <link rel="stylesheet" href="css/poole.css">
-  <link rel="stylesheet" href="css/syntax.css">
-  <link rel="stylesheet" href="css/hyde.css">
-  <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=PT+Sans:400,400italic,700|Abril+Fatface">
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="http://localhost:4000/public/apple-touch-icon-144-precomposed.png">
-  <link rel="shortcut icon" href="http://localhost:4000/public/favicon.ico">
-  <link rel="alternate" type="application/rss+xml" title="RSS" href="http://localhost:4000/atom.xml">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nithesh Chandher Karthikeyan · Generative AI &amp; Computer Vision">
+  <meta property="og:description" content="Final-year PhD student at Linköping University working on diffusion models, representation conditioning and synthetic data. Open to roles from late 2027.">
+  <meta property="og:url" content="https://nitheshchandher.github.io/">
+  <meta property="og:image" content="https://nitheshchandher.github.io/images/web/nithesh.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="images/web/nithesh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nithesh Chandher Karthikeyan",
+    "jobTitle": "PhD Student in Machine Learning",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Linköping University" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Uppsala University" },
+      { "@type": "CollegeOrUniversity", "name": "Vellore Institute of Technology" }
+    ],
+    "email": "mailto:nithesh.chandher.karthikeyan@liu.se",
+    "url": "https://nitheshchandher.github.io/",
+    "image": "https://nitheshchandher.github.io/images/web/nithesh.jpg",
+    "knowsAbout": ["Diffusion models", "Generative AI", "Computer vision", "Representation learning", "Synthetic data", "Deep learning"],
+    "sameAs": [
+      "https://www.linkedin.com/in/nitheshchandher",
+      "https://github.com/NitheshChandher",
+      "https://scholar.google.com/citations?user=gXYH39oAAAAJ"
+    ]
+  }
+  </script>
 </head>
 
-  <body class="theme-base-08">
+<body>
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27C17.55 11.25 14.98 9.5 12 9.5s-5.55 1.75-6.76 4.27zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  </svg>
 
-    <div class="sidebar">
-  <div class="container" >
-    <div class="sidebar-about">
-      <a href="images/nithesh.png"><img style="width:85%;max-width:100%;display:block;margin-left:auto;margin-right:auto" alt="profile photo" src="images/nithesh.png" class="hoverZoomLink"></a>
-      <h1>
-        <a href="" style="text-align: center">
-          Nithesh Chandher
-        </a>
-      </h1>
-      <p class="lead"></p>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container">
+      <a class="nav-brand" href="#top">Nithesh Chandher</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#talks">Talks</a>
+        <a href="#news">News</a>
+        <a class="btn btn-primary" href="data/Nithesh_CV.pdf">Download CV</a>
+      </nav>
     </div>
-    <div>
-      <a href="mailto:nithesh.chandher.karthikeyan@liu.se">Email</a> &nbsp/&nbsp
-      <a href="data/Nithesh_CV.pdf">CV</a> &nbsp/&nbsp
-      <a href="https://www.linkedin.com/in/nitheshchandher">Linkedin</a>
-      <br>
-      <a href="https://github.com/NitheshChandher">Github</a> &nbsp/&nbsp
-      <a href="https://scholar.google.com/citations?user=gXYH39oAAAAJ&hl=en&oi=ao">Google Scholar</a>
-      <p></p>
-    </div>
-    <nav class="sidebar-nav">
-      <a class="sidebar-nav-item" href="#about">Home</a>
-      <a class="sidebar-nav-item" href="#recent-news">Recent News</a>
-      <a class="sidebar-nav-item" href="#research">Publications</a>
-      <a class="sidebar-nav-item" href="#invited">Invited Talks</a>
-      <a class="sidebar-nav-item" href="#service">Service</a>
-      <!-- <a class="sidebar-nav-item" href="#writing">Other Writing</a> -->
-    </nav>
+  </header>
 
-<!--    <p class="sidebar-sticky">&copy; 2021. All rights reserved.</p>-->
-  </div>
-</div>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="badge-open"><span class="dot"></span>Open to opportunities from late 2027</span>
+            <h1>Nithesh Chandher Karthikeyan</h1>
+            <p class="role">PhD Candidate in Machine Learning · Linköping University · WASP</p>
+            <p class="pitch">
+              I build <strong>controllable generative models</strong>. My research focuses on
+              <strong>representation-conditioned diffusion models</strong>: steering image generation with
+              learned visual representations and using the results as <strong>synthetic training data</strong>
+              for downstream computer vision.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="data/Nithesh_CV.pdf"><svg><use href="#i-download"/></svg>Download CV</a>
+              <a class="btn" href="mailto:nithesh.chandher.karthikeyan@liu.se"><svg><use href="#i-mail"/></svg>Email</a>
+              <a class="btn" href="https://www.linkedin.com/in/nitheshchandher"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
+              <a class="btn" href="https://scholar.google.com/citations?user=gXYH39oAAAAJ&amp;hl=en"><svg><use href="#i-scholar"/></svg>Scholar</a>
+              <a class="btn" href="https://github.com/NitheshChandher"><svg><use href="#i-github"/></svg>GitHub</a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="images/web/nithesh.jpg" alt="Portrait of Nithesh Chandher Karthikeyan" width="280" height="280">
+          </div>
+        </div>
 
-    <div class="content container">
-      <div class="page">
-  <h1 id="about">About Me</h1>
+        <div class="quick-facts">
+          <div class="fact"><div class="k">Focus</div><div class="v">Generative AI &amp; Computer Vision</div></div>
+          <div class="fact"><div class="k">Looking for</div><div class="v">Research Scientist · ML Engineer · Postdoc</div></div>
+          <div class="fact"><div class="k">Available</div><div class="v">Late 2027</div></div>
+          <div class="fact"><div class="k">Location</div><div class="v">Sweden · Open to relocation</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <p class="section-sub">Researcher with an engineering background in ML infrastructure</p>
         <p>
-        I'm a fourth-year PhD student at Linköping University, advised by Prof. <a href="https://liu.se/en/employee/gabei62">Gabriel Eilertsen</a> 
-        and Prof. <a href="https://itn-web.it.liu.se/~jonun48/web/Home.php">Jonas Unger</a>. 
-        My research is supported by the <a href="https://wasp-sweden.org/"> Wallenberg AI, Autonomous Systems and Software Program (WASP)</a> and the
-        <a href="https://wasp-sweden.org/multi-dimensional-alignment-and-integration/"> WASP NEST __Main__ </a> funded by the 
-        <a href="https://kaw.wallenberg.org/en"> Knut and Alice Wallenberg Foundation </a>.
-        I'm broadly interested in diffusion models, representation conditioning and synthetic data in deep learning.
+          I'm a final-year PhD student in Generative AI at <a href="https://liu.se/en">Linköping University</a> (Campus Norrköping), in the
+          <a href="https://liu.se/en/research/media-and-information-technology-mit">Media and Information Technology</a> division, advised by
+          Prof. <a href="https://liu.se/en/employee/gabei62">Gabriel Eilertsen</a> and
+          Prof. <a href="https://itn-web.it.liu.se/~jonun48/web/Home.php">Jonas Unger</a>.
+          My research is supported by the <a href="https://wasp-sweden.org/">Wallenberg AI, Autonomous Systems and Software Program (WASP)</a>
+          and the <a href="https://wasp-sweden.org/multi-dimensional-alignment-and-integration/">WASP NEST __Main__</a>, funded by the
+          <a href="https://kaw.wallenberg.org/en">Knut and Alice Wallenberg Foundation</a>.
+          I work on diffusion models, representation conditioning and synthetic data for deep learning.
         </p>
-    <p>
-      Previously I got my bachelors in Computer Science and Engineering at <a href="https://vit.ac.in/">VIT, Vellore </a> and my masters in Computer Science 
-      at <a href="https://www.uu.se/en">Uppsala University</a>, working at the <a href="https://uuinfolab.github.io/"></a>UU-Infolab</a> with 
-      Prof. <a href="https://www.uu.se/en/contact-and-organisation/staff?query=N13-1077">Matteo Magnani</a>.
-      In the past I've also worked as a Reasearch Engineer at <a href="https://www.umu.se/en/">Umeå University</a> for 
-      WARA Media and Language with Prof. <a href="https://www.umu.se/personal/johanna-bjorklund/">Johanna Björklund</a>. I enjoy playing tennis in my free time, 
-      as well as following Manchester United.
-    </p>
+        <p>
+          Before my PhD, I was a <strong>Research Engineer</strong> at <a href="https://www.umu.se/en/">Umeå University</a> for
+          WARA Media and Language with Prof. <a href="https://www.umu.se/personal/johanna-bjorklund/">Johanna Björklund</a>,
+          where I built and maintained a cloud-based ML platform and supported international benchmarks (VOT 2022, GENEA 2022).
+          I hold an MSc in Computer Science from <a href="https://www.uu.se/en">Uppsala University</a>, where I did my thesis at the
+          <a href="https://uuinfolab.github.io/">UU-InfoLab</a> with Prof. <a href="https://www.uu.se/en/contact-and-organisation/staff?query=N13-1077">Matteo Magnani</a>,
+          and a BTech in Computer Science and Engineering from <a href="https://vit.ac.in/">VIT, Vellore</a>.
+        </p>
+        <p>
+          Outside research I enjoy playing tennis and following Manchester United.
+        </p>
+      </div>
+    </section>
 
-<h1 id="recent-news">Recent News</h1>
-<ul>
-  <li><strong id="news">[Oct 2026]</strong> Co-organized and attended the WASP Study Trip to Vietnam. Visited FPT AI Center, VNU-UET, VinMotion, VinUniversity, NIC, VTI, SotaTek and Hanoi University of Science and Technology.</li>
-  <li><strong id="news">[Oct 2026]</strong> Attended the WASP Study Trip to San Francisco, USA. Visited Google DeepMind, Stanford University, and other tech companies in the area.</li>
-  <li><strong id="news">[Sep 2026]</strong> Presented my 60% seminar at Linköping University. <a href="https://youtu.be/OPYVR-TRxn8">[Video]</a></li>
-  <li><strong id="news">[Aug 2026]</strong> Our paper "Evaluating Representation Conditioned Diffusion Models: A Comparative Study of Representation Encoders" has been accepted to the <a href="https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation">Journal of Visual Communication and Image Representation</a>! <a href="https://doi.org/10.1016/j.jvcir.2026.104950">[Preprint]</a></li>
-  <li><strong id="news">[July 2026]</strong> Co-authored a paper and submitted to <a href="https://accv2026.org">ACCV 2026</a></li>
-  <li><strong id="news">[June 2026]</strong> Submitted a paper to <a href="https://wacv.thecvf.com">WACV 2027</a></li> 
-  <li><strong id="news">[June 2026]</strong> Attended the <a href="https://cvpr.thecvf.com/virtual/2026/index.html">CVPR 2026</a> conference in Denver, Colorado.</li>
-  <li><strong id="news">[May 2026]</strong> Attended a retreat with the WASP WARA Media and Language community in Abisko, Sweden.</li>
-  <li><strong id="news">[May 2026]</strong> Our short paper titled "Representation-Conditioned Diffusion Models for Guided Training Data Generation" has been accepted to the CVPR 2026 Workshop.</li>
-  <li><strong id="news">[Mar 2026]</strong> Submitted a paper to <a href="https://cvpr.thecvf.com">CVPR 2026 Workshop</a></li>
-  <li><strong id="news">[Jan 2026]</strong> Attended the <a href="https://wasp-sweden.org/wasp-winter-conference-2026-features-collaboration-and-community/">WASP Winter Conference</a> in Örebro and presented my research poster on Evaluating Representation Conditioned Diffusion Models.</li>
-  <li><strong id="news">[Nov 2025]</strong> Submitted our paper "Evaluating Representation Conditioned Diffusion Models: A Comparative Study of Representation Encoders" to <a href="https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation">Journal of Visual Communication and Image Representation</a>! <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5772685">[Preprint]</a></li>
-  <li><strong id="news">[Mar 2025]</strong> Submitted our short paper "Towards Controllable Image Generation through Representation Conditioning" to <a href="https://ssba.org.se/ssba2025/">SSBA/SSDL Symposium</a> in Stockholm and presented our poster! <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1995858&dswid=5256">[Paper]</a></li>
-  <li><a href="#" id="more-link">More...</a></li>
-  <div id="more-news" style="display:none;">
-    <li><strong id="news">[Nov 2024]</strong> Participated in the WARA M&L Community days and was involved in the discussions on Multimodal Foundation Models, Graph-Based and Structured Learning, Creative and Interactive AI and Embodied Learning.</li>
-    <li><strong id="news">[Oct 2024]</strong> Participated in WASP Academia and Industry days and presented my research poster.</li>
-    <li><strong id="news">[Sep 2024]</strong> Participated in WASP trip to Italy. Visits to Univ of Pisa, Scuola Superiore Sant’Anna, HiPeRT Lab in Univ of Modena, Politecnico di Milano, Univ of Turin, Ferrari Musueum, Tetra Pak, and Reply. Attended Italian Tech Fair! </li>
-    <li><strong id="news">[May 2024]</strong> Attended WASP NEST _main_ Retreat in Örebro</li>
-    <li><strong id="news">[Jan 2024]</strong> Attended the WASP Winter Conference in Norrköping.</li>
-    <li><strong id="news">[Sep 2023]</strong> Participated in the WASP study trip to Boston, USA. Visited different research groups in Harvard, MIT and some companies. Presented my research poster at MIT.</li>
-    <li><strong id="news">[Aug 2023]</strong> Participated in the WASP WARA Community Building Summer School.</li>
-    <li><strong id="news">[Aug 2023]</strong> Participated in the WASP WARA Media and Language Summer School.</li>
-    <li><strong id="news">[Mar 2023]</strong> Attended the <a href="https://ssba.org.se/ssba2023/"> SSBA/SSDL Symposium</a> in Kolmarden.</li>
-    <li><strong id="news">[Jan 2023]</strong> Attended the WASP Winter Conference in Norrköping.</li>
-    <li><strong id="news">[Jan 2023]</strong> Started my PhD at Linköping University!</li>
-  </div>
+    <!-- Expertise -->
+    <section id="expertise" class="alt">
+      <div class="container">
+        <h2 class="section-title">Expertise</h2>
+        <p class="section-sub">What I bring to a research or applied ML team</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Diffusion &amp; Generative Models</h3>
+            <p>Latent diffusion models conditioned on learned representations for controllable, semantically guided image generation.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Representation Learning</h3>
+            <p>Systematic comparison of image representation encoders (self-supervised, vision-language and supervised) as conditioning signals.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🧪</div>
+            <h3>Synthetic Training Data</h3>
+            <p>Guided generation of training data to improve downstream computer vision models, with rigorous evaluation protocols.</p>
+          </div>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h4>ML &amp; Research</h4>
+            <div class="chips">
+              <span class="chip">Generative AI</span>
+              <span class="chip">Diffusion Models</span>
+              <span class="chip">Computer Vision</span>
+              <span class="chip">Synthetic Data Generation</span>
+              <span class="chip">Representation Learning</span>
+              <span class="chip">Deep Learning</span>
+              <span class="chip">Large Language Models (LLMs)</span>
+              <span class="chip">Fine-Tuning</span>
+              <span class="chip">Retrieval-Augmented Generation (RAG)</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">AI Agents</span>
+              <span class="chip">GANs</span>
+              <span class="chip">Transfer &amp; Federated Learning</span>
+              <span class="chip">Model Evaluation &amp; Benchmarking</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Engineering &amp; Tools</h4>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">PyTorch</span>
+              <span class="chip">Hugging Face</span>
+              <span class="chip">GPU Training</span>
+              <span class="chip">TensorFlow / Keras</span>
+              <span class="chip">NumPy · Pandas · scikit-learn</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">Databricks</span>
+              <span class="chip">Docker</span>
+              <span class="chip">OpenStack / Cloud</span>
+              <span class="chip">SQL</span>
+              <span class="chip">C / C++</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Communication &amp; Leadership</h4>
+            <div class="chips">
+              <span class="chip">Scientific Writing</span>
+              <span class="chip">Teaching &amp; Lecturing</span>
+              <span class="chip">Event Organisation</span>
+              <span class="chip">Industry Collaboration</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4>Languages</h4>
+            <div class="chips">
+              <span class="chip">English (professional)</span>
+              <span class="chip">Tamil (native)</span>
+              <span class="chip">Swedish (elementary)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs">
+          <h4>Certifications</h4>
+          <ul class="cert-list">
+            <li><strong>Academy Accreditation – Generative AI Fundamentals</strong><span>Databricks · 2026</span></li>
+            <li><strong>AI for All: From Basics to GenAI Practice</strong><span>NVIDIA · 2026</span></li>
+            <li><strong>AI Agents Fundamentals</strong><span>Hugging Face · 2026</span></li>
+            <li><strong>Career Essentials in Generative AI</strong><span>Microsoft &amp; LinkedIn · 2026</span></li>
+            <li><strong>Build Better Generative Adversarial Networks (GANs)</strong><span>DeepLearning.AI · 2023</span></li>
+            <li><strong>Introduction to Data Science Specialization</strong><span>IBM / Coursera · 2020</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <div class="container">
+        <h2 class="section-title">Publications</h2>
+        <p class="section-sub">* indicates equal contribution · Full list on <a href="https://scholar.google.com/citations?user=gXYH39oAAAAJ&amp;hl=en">Google Scholar</a></p>
+
+        <article class="pub">
+          <img src="images/web/eval-rcdm.jpg" alt="Evaluating representation conditioned diffusion models" loading="lazy">
+          <div>
+            <h3><span class="tag">Journal</span><a href="https://doi.org/10.1016/j.jvcir.2026.104950">Evaluating representation conditioned diffusion models: A comparative study of image-based representation encoders</a></h3>
+            <p class="authors"><strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen</p>
+            <p class="venue">Journal of Visual Communication and Image Representation (JVCIR), 2026</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://doi.org/10.1016/j.jvcir.2026.104950">Paper</a>
+              <a class="btn btn-sm" href="https://github.com/NitheshChandher/rep-ldm"><svg><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <img src="images/web/rcdm.jpg" alt="Representation-conditioned diffusion models for training data generation" loading="lazy">
+          <div>
+            <h3><span class="tag">CVPR Workshop</span><a href="https://arxiv.org/abs/2605.27495">Representation-Conditioned Diffusion Models for Guided Training Data Generation</a></h3>
+            <p class="authors"><strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen</p>
+            <p class="venue">The 3rd Synthetic Data for Computer Vision Workshop @ CVPR 2026</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://arxiv.org/abs/2605.27495">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <img src="images/web/dino-ldm.jpg" alt="Controllable image generation through representation conditioning" loading="lazy">
+          <div>
+            <h3><span class="tag">Symposium</span><a href="https://arxiv.org/abs/2605.27343">Towards Controllable Image Generation through Representation Conditioning</a></h3>
+            <p class="authors"><strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen</p>
+            <p class="venue">Swedish Symposium on Image Analysis and Deep Learning (SSBA/SSDL), 2025</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://arxiv.org/abs/2605.27343">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <img src="images/web/masterthesis.jpg" alt="Analysis of visual political communication on YouTube" loading="lazy">
+          <div>
+            <h3><span class="tag green">MSc Thesis</span><a href="https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1574931&amp;dswid=2414">Analysis of Visual Political Communication on YouTube</a></h3>
+            <p class="authors"><strong>Nithesh Chandher Karthikeyan</strong></p>
+            <p class="venue">Master's Thesis, Uppsala University, 2021</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1574931&amp;dswid=2414">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <img src="images/web/federatedlearning.jpg" alt="Decentralized air quality monitoring and prediction" loading="lazy">
+          <div>
+            <h3><span class="tag green">Report</span><a href="https://github.com/EricssonResearch/damp/blob/master/group1/docs/damp_productreport.pdf">Decentralized Air quality Monitoring and Prediction (DAMP) – Product Report</a></h3>
+            <p class="authors">Ahmet Can Turgut, Borja González Farías, Egemen Yiğit Kömürcü, Jad Ali Daoud, Laleh Aftabi, <strong>Nithesh Chandher Karthikeyan</strong>, Raheel Ali, Reuben Rajkumar Sajith, Saradh Tiwari, Uvais Karni, and Vaidehi Vipra</p>
+            <p class="venue">Ericsson Research, 2020</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://github.com/RaheelTheDeveloper/damp/blob/main/docs/damp_productreport.pdf">Paper</a>
+              <a class="btn btn-sm" href="https://github.com/EricssonResearch/damp?tab=readme-ov-file"><svg><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <img src="images/web/ijrte.jpg" alt="Intelligent framework for public transport bus services" loading="lazy">
+          <div>
+            <h3><span class="tag">Journal</span><a href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S4/B10030782S419.pdf">Intelligent Framework for Public Transport Bus Services system</a></h3>
+            <p class="authors"><strong>Nithesh Chandher Karthikeyan*</strong>, Aswath Ananthasamy*, and Yokesh Babu Sundaresan</p>
+            <p class="venue">International Journal of Recent Technology and Engineering (IJRTE), 2019</p>
+            <div class="links">
+              <a class="btn btn-sm" href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S4/B10030782S419.pdf">Paper</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="alt">
+      <div class="container">
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <p class="section-sub">Research, engineering and teaching across academia and industry collaborations</p>
+        <div class="timeline-wrap">
+          <div>
+            <h3>Experience</h3>
+            <ul class="timeline">
+              <li>
+                <div class="when">Jan 2023 – Present</div>
+                <h3>Doctoral Student, Generative AI</h3>
+                <div class="where">Linköping University (Campus Norrköping) · Media and Information Technology · WASP</div>
+                <p>Representation-conditioned diffusion models for controllable image generation and synthetic training data. Teaching on the Sequence Modelling for Deep Learning course; organiser of the Visual Computing Lab reading group.</p>
+              </li>
+              <li>
+                <div class="when">Jul 2021 – Dec 2022</div>
+                <h3>Research Engineer</h3>
+                <div class="where">WARA Media and Language, Umeå University · Sweden</div>
+                <p>Designed, built and maintained the WARA ML machine learning platform on OpenStack cloud infrastructure. Supported benchmarking for the VOT 2022 visual object tracking challenge and GENEA 2022 gesture generation challenge, and worked with academic and industry partners on data and platform requirements.</p>
+              </li>
+              <li>
+                <div class="when">Sep 2020 – Jul 2021</div>
+                <h3>Research Intern &amp; MSc Thesis Student</h3>
+                <div class="where">Uppsala University InfoLab · Uppsala, Sweden</div>
+                <p>Developed transfer-learning pipelines to analyse visual political communication on YouTube, including custom image classifiers and OCR/vision-API information extraction from video frames.</p>
+              </li>
+              <li>
+                <div class="when">Oct 2020 – Dec 2020</div>
+                <h3>Machine Learning Intern</h3>
+                <div class="where">Screel Labs</div>
+                <p>Built an image-segmentation and handwriting-recognition pipeline to digitise handwritten medical (renal profile) records.</p>
+              </li>
+              <li>
+                <div class="when">Sep 2020 – Mar 2021</div>
+                <h3>Graduate Teaching Assistant</h3>
+                <div class="where">Uppsala University</div>
+                <p>Data Mining I (1DL360): supervised student projects on preprocessing, classification, clustering and association rule mining.</p>
+              </li>
+              <li>
+                <div class="when">Jun 2018 – Jul 2018</div>
+                <h3>Student Intern</h3>
+                <div class="where">Hewlett Packard Enterprise · Chennai, India</div>
+                <p>Android app development.</p>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <ul class="timeline">
+              <li>
+                <div class="when">2023 – 2027 (expected)</div>
+                <h3>PhD, Visualization (Machine Learning)</h3>
+                <div class="where">Linköping University (Campus Norrköping), Sweden</div>
+                <p>Thesis focus: Generative AI for synthetic imaging. Advisors: Prof. Gabriel Eilertsen &amp; Prof. Jonas Unger. Division of Media and Information Technology; funded by WASP.</p>
+              </li>
+              <li>
+                <div class="when">2019 – 2021</div>
+                <h3>MSc, Computer Science</h3>
+                <div class="where">Uppsala University, Sweden</div>
+                <p>Statistical ML, Natural Computation for ML, AI, Data Mining, Intelligent Interactive Systems.</p>
+              </li>
+              <li>
+                <div class="when">2015 – 2019</div>
+                <h3>BTech, Computer Science and Engineering</h3>
+                <div class="where">Vellore Institute of Technology (VIT), India</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Talks & Service -->
+    <section id="talks">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">Talks &amp; Lectures</h2>
+          <p class="section-sub">Recordings available</p>
+          <ul class="list">
+            <li><span class="date">Sep 2026</span><span class="body"><strong>60% PhD Seminar</strong>: <em>Representation Conditioned Diffusion Models for Controllable Image Generation</em> <a href="https://youtu.be/OPYVR-TRxn8">[Recording]</a></span></li>
+            <li><span class="date">Nov 2025</span><span class="body"><strong>Research Presentation</strong>: <em>Representation Conditioned Diffusion Models</em> <a href="https://youtu.be/D_G_ODieLYU">[Recording]</a></span></li>
+            <li><span class="date">Nov 2025</span><span class="body"><strong>Lecture</strong>: <em>Sequence Modelling, Deep Learning course, Linköping University</em> <a href="https://youtu.be/AR5tsRM7Ov4">[Recording]</a></span></li>
+            <li><span class="date">Mar 2025</span><span class="body"><strong>ESC Interview</strong>: <em>PG and Doctoral Studies in Sweden</em> <a href="https://youtu.be/8gZNPcsGg_g?si=9IJmiP4GCg_m518r">[Recording]</a></span></li>
+            <li><span class="date">Nov 2024</span><span class="body"><strong>First Lecture</strong>: <em>Sequence Modelling, Deep Learning course, Linköping University</em> <a href="https://youtu.be/InhOs35vocA">[Recording]</a></span></li>
+          </ul>
+        </div>
+        <div id="service">
+          <h2 class="section-title">Service &amp; Leadership</h2>
+          <p class="section-sub">Organising and representing the research community</p>
+          <ul class="list">
+            <li><span class="date">2026</span><span class="body"><strong>Co-Organizer</strong>: <a href="https://waraml.org/hanoi2026/">WASP PhD Study Trip to Vietnam</a></span></li>
+            <li><span class="date">2026</span><span class="body"><strong>Organizer</strong>: <a href="https://computergraphics.on.liu.se/vcl_reading_group/">Visual Computing Lab (VCL) Reading Group</a></span></li>
+            <li><span class="date">2024–2025</span><span class="body"><strong>Deputy PhD Representative</strong>: <a href="https://liu.se/en/research/media-and-information-technology-mit">Media and Information Technology Unit, Linköping University</a></span></li>
+            <li><span class="date">2022–2023</span><span class="body"><strong>Co-Organizer</strong>: <a href="https://teonikolov.github.io/entries-job/WASP-Summer-School-2022.html">WASP Summer School</a></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="alt">
+      <div class="container">
+        <h2 class="section-title">Recent News</h2>
+        <p class="section-sub">Papers, conferences and community</p>
+        <ul class="list">
+          <li><span class="date">Oct 2026</span><span class="body">Co-organized and attended the WASP Study Trip to Vietnam. Visited FPT AI Center, VNU-UET, VinMotion, VinUniversity, NIC, VTI, SotaTek and Hanoi University of Science and Technology.</span></li>
+          <li><span class="date">Oct 2026</span><span class="body">Attended the WASP Study Trip to San Francisco, USA. Visited Google DeepMind, Stanford University, and other tech companies in the area.</span></li>
+          <li><span class="date">Sep 2026</span><span class="body">Presented my 60% seminar at Linköping University. <a href="https://youtu.be/OPYVR-TRxn8">[Video]</a></span></li>
+          <li><span class="date">Aug 2026</span><span class="body">📄 Our paper "Evaluating Representation Conditioned Diffusion Models: A Comparative Study of Representation Encoders" was accepted to the <a href="https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation">Journal of Visual Communication and Image Representation</a>! <a href="https://doi.org/10.1016/j.jvcir.2026.104950">[Paper]</a></span></li>
+          <li><span class="date">Jul 2026</span><span class="body">Co-authored a paper submitted to <a href="https://accv2026.org">ACCV 2026</a>.</span></li>
+          <li><span class="date">Jun 2026</span><span class="body">Submitted a paper to <a href="https://wacv.thecvf.com">WACV 2027</a>.</span></li>
+          <li><span class="date">Jun 2026</span><span class="body">Attended <a href="https://cvpr.thecvf.com/virtual/2026/index.html">CVPR 2026</a> in Denver, Colorado.</span></li>
+          <li><span class="date">May 2026</span><span class="body">Attended a retreat with the WASP WARA Media and Language community in Abisko, Sweden.</span></li>
+          <li><span class="date">May 2026</span><span class="body">📄 Our short paper "Representation-Conditioned Diffusion Models for Guided Training Data Generation" was accepted to the CVPR 2026 Workshop.</span></li>
+          <li><span class="date">Mar 2026</span><span class="body">Submitted a paper to the <a href="https://cvpr.thecvf.com">CVPR 2026 Workshop</a>.</span></li>
+          <li><span class="date">Jan 2026</span><span class="body">Presented my poster on Evaluating Representation Conditioned Diffusion Models at the <a href="https://wasp-sweden.org/wasp-winter-conference-2026-features-collaboration-and-community/">WASP Winter Conference</a> in Örebro.</span></li>
+          <li><span class="date">Nov 2025</span><span class="body">Submitted "Evaluating Representation Conditioned Diffusion Models" to <a href="https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation">JVCIR</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5772685">[Preprint]</a></span></li>
+          <li><span class="date">Mar 2025</span><span class="body">Presented our poster "Towards Controllable Image Generation through Representation Conditioning" at the <a href="https://ssba.org.se/ssba2025/">SSBA/SSDL Symposium</a> in Stockholm. <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1995858&amp;dswid=5256">[Paper]</a></span></li>
+        </ul>
+        <ul class="list" id="more-news">
+          <li><span class="date">Nov 2024</span><span class="body">Participated in the WARA M&amp;L Community Days: discussions on Multimodal Foundation Models, Graph-Based and Structured Learning, Creative and Interactive AI, and Embodied Learning.</span></li>
+          <li><span class="date">Oct 2024</span><span class="body">Presented my research poster at WASP Academia and Industry Days.</span></li>
+          <li><span class="date">Sep 2024</span><span class="body">WASP trip to Italy: University of Pisa, Scuola Superiore Sant'Anna, HiPeRT Lab (University of Modena), Politecnico di Milano, University of Turin, Ferrari Museum, Tetra Pak, Reply, and the Italian Tech Week.</span></li>
+          <li><span class="date">May 2024</span><span class="body">Attended the WASP NEST _main_ Retreat in Örebro.</span></li>
+          <li><span class="date">Jan 2024</span><span class="body">Attended the WASP Winter Conference in Norrköping.</span></li>
+          <li><span class="date">Sep 2023</span><span class="body">WASP study trip to Boston, USA: visited research groups at Harvard, MIT and several companies. Presented my research poster at MIT.</span></li>
+          <li><span class="date">Aug 2023</span><span class="body">Participated in the WASP WARA Community Building Summer School.</span></li>
+          <li><span class="date">Aug 2023</span><span class="body">Participated in the WASP WARA Media and Language Summer School.</span></li>
+          <li><span class="date">Mar 2023</span><span class="body">Attended the <a href="https://ssba.org.se/ssba2023/">SSBA/SSDL Symposium</a> in Kolmården.</span></li>
+          <li><span class="date">Jan 2023</span><span class="body">Attended the WASP Winter Conference in Norrköping.</span></li>
+          <li><span class="date">Jan 2023</span><span class="body">🎓 Started my PhD at Linköping University!</span></li>
+        </ul>
+        <button class="btn toggle-btn" id="more-link" aria-expanded="false">Show older news</button>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Let's talk</h2>
+        <p class="section-sub">
+          I'm looking for <strong>Research Scientist</strong>, <strong>Applied Scientist / ML Engineer</strong>,
+          <strong>Generative AI / Computer Vision</strong> and <strong>postdoc</strong> positions starting late 2027,
+          in Sweden, across Europe, or with relocation. I'm happy to chat about roles, collaborations or internships.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:nithesh.chandher.karthikeyan@liu.se"><svg><use href="#i-mail"/></svg>Get in touch</a>
+          <a class="btn" href="data/Nithesh_CV.pdf"><svg><use href="#i-download"/></svg>Download CV</a>
+          <a class="btn" href="https://www.linkedin.com/in/nitheshchandher"><svg><use href="#i-linkedin"/></svg>Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Nithesh Chandher Karthikeyan · Linköping, Sweden</div>
+  </footer>
+
   <script>
-    document.getElementById('more-link').addEventListener('click', function(event) {
-      event.preventDefault();
-      var moreNews = document.getElementById('more-news');
-      if (moreNews.style.display === 'none') {
-        moreNews.style.display = 'block';
-        this.textContent = 'Less...';
-      } else {
-        moreNews.style.display = 'none';
-        this.textContent = 'More...';
-      }
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    var moreLink = document.getElementById('more-link');
+    moreLink.addEventListener('click', function () {
+      var open = document.getElementById('more-news').classList.toggle('show');
+      this.textContent = open ? 'Show less' : 'Show older news';
+      this.setAttribute('aria-expanded', open);
+    });
+
+    var toggle = document.querySelector('.nav-toggle');
+    var links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    links.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') { links.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
     });
   </script>
-</ul>
-
-
-<h1 id="research">Publications and Reports</h1>
-<p><em>* indicates equal contribution</em></p>        
-
-<table id="publications-table"><tbody>
-      <tr>
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/eval-rcdm.png" alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://doi.org/10.1016/j.jvcir.2026.104950">
-                <papertitle>Evaluating representation conditioned diffusion models: A comparative study of image-based representation encoders</papertitle>
-              </a>
-              <br>
-              <strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen.
-              <br>
-              <em>Journal of Visual Communication and Image Representation</em>, 2026. 
-              <br>
-              <a href="https://doi.org/10.1016/j.jvcir.2026.104950" class="button-link">Paper</a>
-              <a href="https://github.com/NitheshChandher/rep-ldm" class="button-link">Code</a>
-            </td>
-          </tr>
-
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/rcdm.png" alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://arxiv.org/abs/2605.27495">
-                <papertitle>Representation-Conditioned Diffusion Models for Guided Training Data Generation</papertitle>
-              </a>
-              <br>
-              <strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen.
-              <br>
-              <em>The 3rd Synthetic Data for Computer Vision - CVPR 2026 Workshop</em>, 2026. 
-              <br>
-              <a href="https://arxiv.org/abs/2605.27495" class="button-link">Paper</a> 
-            </td>
-          </tr>
-
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/dino-ldm.png" alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://arxiv.org/abs/2605.27343">
-                <papertitle>Towards Controllable Image Generation through Representation Conditioning</papertitle>
-              </a>
-              <br>
-              <strong>Nithesh Chandher Karthikeyan</strong>, Jonas Unger, and Gabriel Eilertsen.
-              <br>
-              <em>Swedish Symposium on Image Analysis and Deep Learning</em>, 2025. 
-              <br>
-              <a href="https://arxiv.org/abs/2605.27343" class="button-link">Paper</a> 
-            </td>
-          </tr>
-          
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/masterthesis.png" alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1574931&dswid=2414">
-                <papertitle>Analysis of Visual Political Communication on YouTube</papertitle>
-              </a>
-              <br>
-              <strong>Nithesh Chandher Karthikeyan</strong>.
-              <br>
-              Masters Thesis, 2021. 
-              <br>
-              <a href="https://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1574931&dswid=2414" class="button-link">Paper</a> 
-            </td>
-          </tr>
-
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/federatedlearning.png " alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://github.com/EricssonResearch/damp/blob/master/group1/docs/damp_productreport.pdf">
-                <papertitle>Decentralized Air quality Monitoring and Prediction (DAMP)-Product Report</papertitle>
-              </a>
-              <br>
-              Ahmet Can Turgut, Borja González Farías, Egemen Yiğit Kömürcü, Jad Ali Daoud, Laleh Aftabi, <strong>Nithesh Chandher Karthikeyan</strong>, Raheel Ali, Reuben Rajkumar Sajith, Saradh Tiwari, Uvais Karni, and Vaidehi Vipra.
-              <br>
-              <em>Ericsson Research</em>, 2020. 
-              <br>
-              <a href="https://github.com/RaheelTheDeveloper/damp/blob/main/docs/damp_productreport.pdf" class="button-link">Paper</a> <a href="https://github.com/EricssonResearch/damp?tab=readme-ov-file" class="button-link">Code</a>
-            </td>
-          </tr>
-
-          <tr>
-            <td class="paper_icon" >
-              <div class="one">
-              <img src="images/ijrte.png" alt="blind-date" width="160" height="160">
-              </div>
-            </td>
-            <td class="paper_content" width="75%" valign="middle">
-              <a href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S4/B10030782S419.pdf">
-                <papertitle>Intelligent Framework for Public Transport Bus Services system</papertitle>
-              </a>
-              <br>
-              <strong>Nithesh Chandher Karthikeyan*</strong>, Aswath Ananthasamy*, and Yokesh Babu Sundaresan.
-              <br>
-              <em>International Journal of Recent Technology and Engineering (IJRTE)</em>, 2019. 
-              <br>
-              <a href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S4/B10030782S419.pdf" class="button-link">Paper</a> 
-            </td>
-          </tr>
-
-        </tbody></table>
-
-<h1 id="invited">Invited Talks and Lectures</h1>
-          <ul>  
-                <li><strong>Half-Time Ph.D. Presentation, September 2026</strong><em> on Representation Conditioned Diffusion Models for Controllable Image Generation</em> <a href="https://youtu.be/OPYVR-TRxn8">[Recording]</a></li>
-                <li><strong>My Research Presentation, November 2025</strong><em> on Representation Conditioned Diffusion Models</em> <a href="https://youtu.be/D_G_ODieLYU">[Recording]</a></li>
-                <li><strong>Lecture, November 2025</strong><em> on Sequence Modelling for Deep Learning Course in Linkoping University</em> <a href="https://youtu.be/AR5tsRM7Ov4">[Recording]</a></li>
-                <li><strong>ESC Interview, March 2025</strong> <em>on PG and Doctoral Studies in Sweden</em> <a href="https://youtu.be/8gZNPcsGg_g?si=9IJmiP4GCg_m518r">[Recording]</a></li>
-                <li><strong>My First Lecture, November 2024</strong><em> on Sequence Modelling for Deep Learning Course in Linkoping University</em> <a href="https://youtu.be/InhOs35vocA">[Recording]</a></li>
-          </ul>
-
-        
-<h1 id="service">Service</h1>
-        <ul>
-          <li> <strong>Co-Organizer: <a href="https://waraml.org/hanoi2026/">WASP PhD Study Trip to Vietnam</a></strong> [2026] </li>
-          <li> <strong>Organizer: <a href="https://computergraphics.on.liu.se/vcl_reading_group/">Visual Computing Lab (VCL) Reading Group</a></strong> [2026] </li>
-          <li> <strong>Deputy PhD Representative:<a href="https://liu.se/en/research/media-and-information-technology-mit"> Media and Information Technology Unit at Linköping University</a></strong> [2024-2025] </li>
-          <li> <strong>Co-Organizer: <a href="https://teonikolov.github.io/entries-job/WASP-Summer-School-2022.html">WASP Summer School</a></strong> [2022, 2023]</li>      
-          </ul>
-
-    </div>
-
-  </body>
+</body>
 </html>
